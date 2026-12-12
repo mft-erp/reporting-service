@@ -9,7 +9,6 @@ import lombok.Setter;
 import lombok.experimental.SuperBuilder;
 
 import java.time.Instant;
-import java.time.LocalDateTime;
 import java.util.UUID;
 
 @Entity
@@ -19,7 +18,7 @@ import java.util.UUID;
 @Getter
 @Setter
 @SuperBuilder
-public class TimeLineEvent extends BaseEntity{
+public class TimelineEvent extends BaseEntity{
 
     @Column(name="source_event_id")
     private UUID sourceEventId;
