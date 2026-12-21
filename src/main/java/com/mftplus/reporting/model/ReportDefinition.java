@@ -39,7 +39,8 @@ public class ReportDefinition extends BaseEntity{
     private Boolean active;
 
     @OneToMany(
-            mappedBy = "reportDefinition"
+            mappedBy = "reportDefinition",
+            fetch = FetchType.LAZY
     )
     private List<ReportExecution> executions = new ArrayList<>();
 

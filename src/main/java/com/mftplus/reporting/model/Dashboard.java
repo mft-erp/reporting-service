@@ -1,9 +1,6 @@
 package com.mftplus.reporting.model;
 
-import jakarta.persistence.Column;
-import jakarta.persistence.Entity;
-import jakarta.persistence.OneToMany;
-import jakarta.persistence.Table;
+import jakarta.persistence.*;
 import lombok.Getter;
 import lombok.NoArgsConstructor;
 import lombok.Setter;
@@ -33,7 +30,8 @@ public class Dashboard extends BaseEntity{
 
     @OneToMany(
             mappedBy = "dashboard",
-            orphanRemoval = true
+            orphanRemoval = true,
+            fetch = FetchType.LAZY
     )
     private List<DashboardWidget> widgets = new ArrayList<>();
 

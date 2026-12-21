@@ -32,7 +32,7 @@ public class DashboardWidget extends BaseEntity{
     @Column(name="display_order")
     private Integer displayOrder;
 
-    @ManyToOne()
+    @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(
             name = "dashboard_id",
             nullable = false

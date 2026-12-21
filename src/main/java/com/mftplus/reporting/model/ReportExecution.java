@@ -47,7 +47,7 @@ public class ReportExecution extends BaseEntity{
     @Column(name="error_message")
     private String errorMessage;
 
-    @ManyToOne
+    @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(
             name = "report_definition_id",
             nullable = false
