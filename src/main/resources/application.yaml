@@ -1,11 +1,11 @@
 spring:
   application:
-    name: identity-service
+    name: reporting-service
 
 # ==================== DATABASE (H2) ====================
   datasource:
     driver-class-name: org.h2.Driver
-    url: jdbc:h2:file:./db/identity_db;DB_CLOSE_ON_EXIT=FALSE;DB_CLOSE_DELAY=-1;MODE=ORACLE
+    url: jdbc:h2:file:./db/reporting_db;DB_CLOSE_ON_EXIT=FALSE;DB_CLOSE_DELAY=-1;MODE=ORACLE
     username: sa
     password:
 
@@ -56,4 +56,4 @@ management:
 
 # ==================== SERVER ====================
 server:
-  port: 8086
+  port: 8087
