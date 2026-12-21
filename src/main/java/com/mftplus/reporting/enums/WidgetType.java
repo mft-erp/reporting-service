@@ -1,5 +1,9 @@
 package com.mftplus.reporting.enums;
 
 public enum WidgetType {
-    D
+    NUMBER,
+    BAR_CHART,
+    LINE_CHART,
+    PIE_CHART,
+    TABLE
 }

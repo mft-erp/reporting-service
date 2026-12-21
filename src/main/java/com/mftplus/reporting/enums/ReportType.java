@@ -1,5 +1,10 @@
 package com.mftplus.reporting.enums;
 
 public enum ReportType {
-    C
+    HR,
+    FINANCE,
+    INVENTORY,
+    CORRESPONDENCE,
+    COMMUNICATION,
+    GENERAL
 }
