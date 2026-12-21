@@ -36,13 +36,13 @@ public class ReportDefinitionService {
 
         existingReportDefinition.setName(reportDefinition.getName());
 
-        existingReportDefinition.setReportCode(reportDefinition.getReportCode());
+        existingReportDefinition.setCode(reportDefinition.getCode());
 
-        existingReportDefinition.setReportType(reportDefinition.getReportType());
+        existingReportDefinition.setType(reportDefinition.getType());
 
         existingReportDefinition.setFilterSchema(reportDefinition.getFilterSchema());
 
-        existingReportDefinition.setIsActive(reportDefinition.getIsActive());
+        existingReportDefinition.setActive(reportDefinition.getActive());
 
         return existingReportDefinition;
     }

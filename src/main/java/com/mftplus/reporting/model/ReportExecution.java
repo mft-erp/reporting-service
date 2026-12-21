@@ -9,7 +9,6 @@ import lombok.Setter;
 import lombok.experimental.SuperBuilder;
 
 import java.time.Instant;
-import java.time.LocalDateTime;
 import java.util.UUID;
 
 @Entity
@@ -35,11 +34,11 @@ public class ReportExecution extends BaseEntity{
 
     @Enumerated(EnumType.STRING)
     @Column(name="report_status")
-    private ReportStatus reportStatus;
+    private ReportStatus status;
 
     @Enumerated(EnumType.STRING)
     @Column(name="export_format")
-    private ExportFormat exportFormat;
+    private ExportFormat format;
 
 
     @Column(name="output_path")

@@ -10,7 +10,6 @@ import lombok.experimental.SuperBuilder;
 
 import java.math.BigDecimal;
 import java.time.Instant;
-import java.time.LocalDateTime;
 
 @Entity
 @Table(name="metric_snapshots")
@@ -28,10 +27,10 @@ public class MetricSnapshot extends BaseEntity{
     private String sourceService;
 
     @Column(name="metric_value")
-    private BigDecimal metricValue;
+    private BigDecimal value;
 
     @Column(name="metric_unit")
-    private String metricUnit;
+    private String unit;
 
     @Column(name="collected_at")
     private Instant collectedAt;

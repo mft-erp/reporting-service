@@ -42,9 +42,9 @@ public class ReportExecutionService {
 
         existingReportExecution.setParametersJson(reportExecution.getParametersJson());
 
-        existingReportExecution.setReportStatus(reportExecution.getReportStatus());
+        existingReportExecution.setStatus(reportExecution.getStatus());
 
-        existingReportExecution.setExportFormat(reportExecution.getExportFormat());
+        existingReportExecution.setFormat(reportExecution.getFormat());
 
         existingReportExecution.setOutputPath(reportExecution.getOutputPath());
 

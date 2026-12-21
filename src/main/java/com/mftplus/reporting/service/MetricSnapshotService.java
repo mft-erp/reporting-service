@@ -38,9 +38,9 @@ public class MetricSnapshotService {
 
         existingMetricSnapshot.setSourceService(metricSnapshot.getSourceService());
 
-        existingMetricSnapshot.setMetricValue(metricSnapshot.getMetricValue());
+        existingMetricSnapshot.setValue(metricSnapshot.getValue());
 
-        existingMetricSnapshot.setMetricUnit(metricSnapshot.getMetricUnit());
+        existingMetricSnapshot.setUnit(metricSnapshot.getUnit());
 
         existingMetricSnapshot.setCollectedAt(metricSnapshot.getCollectedAt());
 

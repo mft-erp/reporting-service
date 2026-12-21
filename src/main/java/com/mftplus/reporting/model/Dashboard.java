@@ -29,7 +29,7 @@ public class Dashboard extends BaseEntity{
     private UUID ownerUserId;
 
     @Column(name="is_active")
-    private Boolean isActive;
+    private Boolean active;
 
     @OneToMany(
             mappedBy = "dashboard",

@@ -27,7 +27,7 @@ public class DashboardWidget extends BaseEntity{
 
     @Enumerated(EnumType.STRING)
     @Column(name="widget_type")
-    private WidgetType widgetType;
+    private WidgetType type;
 
     @Column(name="display_order")
     private Integer displayOrder;

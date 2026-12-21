@@ -34,7 +34,7 @@ public class DashboardWidgetService {
 
         existingDashboardWidget.setSourceService(dashboardWidget.getSourceService());
 
-        existingDashboardWidget.setWidgetType(dashboardWidget.getWidgetType());
+        existingDashboardWidget.setType(dashboardWidget.getType());
 
         existingDashboardWidget.setDisplayOrder(dashboardWidget.getDisplayOrder());
 

@@ -10,5 +10,5 @@ import java.util.UUID;
 
 @Repository
 public interface DashboardRepository extends JpaRepository<Dashboard, UUID> {
-    Page<Dashboard> findAllByIsActive(Boolean isActive, Pageable pageable);
+    Page<Dashboard> findAllByActive(Boolean active, Pageable pageable);
 }

@@ -23,20 +23,20 @@ public class ReportDefinition extends BaseEntity{
     private String name;
 
     @Column(name="report_code", nullable = false)
-    private String reportCode;
+    private String code;
 
     @Column(name="description")
     private String description;
 
     @Enumerated(EnumType.STRING)
     @Column(name="report_type")
-    private ReportType reportType;
+    private ReportType type;
 
     @Column(name="filter_schema")
     private String filterSchema;
 
     @Column(name="is_active")
-    private Boolean isActive;
+    private Boolean active;
 
     @OneToMany(
             mappedBy = "reportDefinition"
