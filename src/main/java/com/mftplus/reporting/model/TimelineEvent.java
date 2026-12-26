@@ -3,6 +3,7 @@ package com.mftplus.reporting.model;
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
 import jakarta.persistence.Table;
+import jakarta.persistence.UniqueConstraint;
 import lombok.Getter;
 import lombok.NoArgsConstructor;
 import lombok.Setter;
@@ -12,7 +13,10 @@ import java.time.Instant;
 import java.util.UUID;
 
 @Entity
-@Table(name="timeline_events")
+@Table(
+        name="timeline_events",
+        uniqueConstraints = @UniqueConstraint(columnNames = {"source_event_id","source_service"})
+)
 
 @NoArgsConstructor
 @Getter

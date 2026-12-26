@@ -42,7 +42,7 @@ public class ReportDefinitionService {
 
         existingReportDefinition.setFilterSchema(reportDefinition.getFilterSchema());
 
-        existingReportDefinition.setActive(reportDefinition.getActive());
+        existingReportDefinition.setActive(reportDefinition.isActive());
 
         return existingReportDefinition;
     }

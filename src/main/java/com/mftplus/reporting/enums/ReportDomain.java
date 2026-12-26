@@ -1,6 +1,6 @@
 package com.mftplus.reporting.enums;
 
-public enum ReportType {
+public enum ReportDomain {
     HR,
     FINANCE,
     INVENTORY,

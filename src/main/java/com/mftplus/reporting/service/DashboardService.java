@@ -44,7 +44,7 @@ public class DashboardService {
 
         existingDashboard.setOwnerUserId(dashboard.getOwnerUserId());
 
-        existingDashboard.setActive(dashboard.getActive());
+        existingDashboard.setActive(dashboard.isActive());
 
         return existingDashboard;
 
@@ -65,7 +65,7 @@ public class DashboardService {
 
                                             existingDashboard.setOwnerUserId(dashboard.getOwnerUserId());
 
-                                            existingDashboard.setActive(dashboard.getActive());
+                                            existingDashboard.setActive(dashboard.isActive());
                                             });
                         });
 
@@ -81,7 +81,7 @@ public class DashboardService {
 
         existingDashboard.setOwnerUserId(dashboard.getOwnerUserId());
 
-        existingDashboard.setActive(dashboard.getActive());
+        existingDashboard.setActive(dashboard.isActive());
 
         if (dashboard.getName() != null) {
             dashboard.setName(dashboard.getName().strip());
@@ -91,9 +91,7 @@ public class DashboardService {
             dashboard.setOwnerUserId(dashboard.getOwnerUserId());
         }
 
-        if (dashboard.getActive() != null) {
-            dashboard.setActive(dashboard.getActive());
-        }
+            dashboard.setActive(dashboard.isActive());
 
         return existingDashboard;
     }

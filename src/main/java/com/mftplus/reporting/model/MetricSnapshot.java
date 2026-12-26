@@ -26,7 +26,7 @@ public class MetricSnapshot extends BaseEntity{
     @Column(name="source_service")
     private String sourceService;
 
-    @Column(name="metric_value")
+    @Column(name="metric_value", precision = 19, scale = 4)
     private BigDecimal value;
 
     @Column(name="metric_unit")

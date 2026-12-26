@@ -23,7 +23,7 @@ public class ReportExecution extends BaseEntity{
     @Column(name="requested_by_user_id")
     private UUID requestedByUserId;
 
-    @Column(name = "requested_at")
+    @Column(name = "requested_at", nullable = false)
     private Instant requestedAt;
 
     @Column(name = "completed_at")
@@ -33,11 +33,11 @@ public class ReportExecution extends BaseEntity{
     private String parametersJson;
 
     @Enumerated(EnumType.STRING)
-    @Column(name="report_status")
+    @Column(name="report_status", nullable = false)
     private ReportStatus status;
 
     @Enumerated(EnumType.STRING)
-    @Column(name="export_format")
+    @Column(name="export_format", nullable = false)
     private ExportFormat format;
 
 

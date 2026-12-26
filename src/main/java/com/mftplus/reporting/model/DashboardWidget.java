@@ -16,20 +16,20 @@ import lombok.experimental.SuperBuilder;
 @SuperBuilder
 public class DashboardWidget extends BaseEntity{
 
-    @Column(name="title")
+    @Column(name="title" , nullable = false)
     private String title;
 
-    @Column(name="metric_code")
+    @Column(name="metric_code" , nullable = false)
     private String metricCode;
 
-    @Column(name="source_service")
+    @Column(name="source_service" , nullable = false)
     private String sourceService;
 
     @Enumerated(EnumType.STRING)
-    @Column(name="widget_type")
+    @Column(name="widget_type" , nullable = false)
     private WidgetType type;
 
-    @Column(name="display_order")
+    @Column(name="display_order" , nullable = false)
     private Integer displayOrder;
 
     @ManyToOne(fetch = FetchType.LAZY)

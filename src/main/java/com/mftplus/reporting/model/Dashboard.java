@@ -1,6 +1,7 @@
 package com.mftplus.reporting.model;
 
 import jakarta.persistence.*;
+import lombok.Builder;
 import lombok.Getter;
 import lombok.NoArgsConstructor;
 import lombok.Setter;
@@ -19,15 +20,17 @@ import java.util.UUID;
 @SuperBuilder
 public class Dashboard extends BaseEntity{
 
-    @Column(name="name")
+    @Column(name="name", nullable = false)
     private String name;
 
-    @Column(name="owner_user_id")
+    @Column(name="owner_user_id", nullable = false)
     private UUID ownerUserId;
 
+    @Builder.Default
     @Column(name="is_active")
-    private Boolean active;
+    private boolean active = true;
 
+    @Builder.Default
     @OneToMany(
             mappedBy = "dashboard",
             orphanRemoval = true,
